@@ -3,11 +3,11 @@
 
 ## Roadmap
 0) Project proposal (In development)
-1) Scrape data from all sites mentioned [below](https://github.com/Sanoj32/Major-Project#websites-to-scrape-find-more). (In development)
+1) Scrape data from all sites mentioned [below](#websites-to-scrape). (In development)
 2) Clean the data and remove unnecessary variables and noise. (Pending)
-3) Perform EDA and find out the relationships between variables. (Pending)
+3) Perfrom EDA and find out the relationships between variables. (Pending)
 4) Build a model to predict/give an objective price of the house based on the parameters. (Pending)
-5) Deploy the model using flask(api), HTML, CSS, JS and PHP/Laravel(Backend). (Pending)
+5) Deploy the model using flask(Api), HTML, CSS, JS and PHP/Laravel(Backend). (Pending)
 6) Documentation (Pending)
 
 ## INFROMATION AND RESOURCES
@@ -20,6 +20,7 @@
 * [Pip Python package manager](https://youtu.be/U2ZN104hIcc)
 * [Setting up python virtual env in VSCode](https://youtu.be/Wuuiga0wKdQ)
 * [Data Science Handbook](https://tanthiamhuat.files.wordpress.com/2018/04/pythondatasciencehandbook.pdf)
+* [Mathematics for machine learning *Book*](https://mml-book.github.io/book/mml-book.pdf)
 
 
 
@@ -38,6 +39,23 @@
 
 ### Important Statistics Concepts (Add more)
 * Co-relation between variables
+* [Linear/Multiple](https://youtu.be/yIYKR4sgzI8)/Logistic reression
+* [Squared error of regression line](https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/more-on-regression/v/squared-error-of-regression-line)
+* p-value, level of significance, null and alternate hypothesis.
+* Cost function and Gradient descent
+* Fit a line using least square method.
+
+
+### Important Machine learning Concepts
+*  One hot encoding
+*  Dummy variable trap
+### Algorithms (listed possible best to worst)
+1. Linear regression - Related = Wald's test
+2. Convolution neural networks
+3. Random forest
+4. ID3
+
+Use waka as a testing tool and may use external librariess to check efficiency of the model.
 
 ### Miscellaneous
 * [Basobass data](https://www.kaggle.com/sagyamthapa/nepali-housing-price-dataset?select=2020-4-27.csv)
@@ -49,15 +67,16 @@
 * [How Much Training Data is Required for Machine Learning? (Article)](https://machinelearningmastery.com/much-training-data-required-machine-learning/)
 
 ### Libraries (Must read official docs)
+Go through the basic contents of the docs atleast once
 * [Numpy](https://numpy.org/doc/stable/)
 * [Pandas](https://pandas.pydata.org/docs/)
 * [Seaborn](https://seaborn.pydata.org/introduction.htmlZ)
 * [Matplotlib](https://matplotlib.org/stable/contents.html)
 
-## Websites to scrape (find more)
+## Websites to scrape
 Always try to check if the data is in kaggle before writing a script yourself.
 
-1.  [99aana](https://99aana.com/) - upto /page/668 with BS4
+1.  [99aana](https://99aana.com/properties/?_offer_type=sale&keyword_search=&_listing=&realteo_order=date-desc&_property_type=houses&_price_min=&_price_max=) - BS4
 2.  [Nepal Homes](https://www.nepalhomes.com/) - Might need Selenium
 3.  [Hamrobazar](https://hamrobazar.com)
 4.  [Gharbazar](https://www.gharbazar.com/) - Selenium
